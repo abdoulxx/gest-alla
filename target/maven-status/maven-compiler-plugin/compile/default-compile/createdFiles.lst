@@ -1,0 +1,12 @@
+ci\iua\gestionetd\model\Etudiant.class
+ci\iua\gestionetd\api\EtudiantsResource.class
+ci\iua\gestionetd\model\Note.class
+ci\iua\gestionetd\repository\EtudiantRepository.class
+ci\iua\gestionetd\api\NotesResource.class
+ci\iua\gestionetd\web\NoteServlet.class
+ci\iua\gestionetd\web\EtudiantServlet.class
+ci\iua\gestionetd\repository\NoteRepository.class
+ci\iua\gestionetd\service\EtudiantService.class
+ci\iua\gestionetd\api\ApplicationConfig.class
+ci\iua\gestionetd\util\JPAUtil.class
+ci\iua\gestionetd\service\NoteService.class
